@@ -1,4 +1,5 @@
 # Technical ideas summary
+This is a compilation of ideas from the Slack channel, plus a few additions as I thought of them. Please strike anything that doesn't make sense or fit with the plan. A lot of this is not necessary for MVP.
 
 ## Data
 
