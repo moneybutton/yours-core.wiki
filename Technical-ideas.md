@@ -5,7 +5,7 @@
 - Data should be stored in a content addressable storage network, such as IPFS
 - All records for the social overlay would refer to these objects by hash
 
-## Channels (Post Listing)
+## Channels/Collectives/Listings (Post Listing)
 
 - A seed key-pair defines the root of the channel
 - public key verifies posts are allowed if they have been encrypted with the private key
